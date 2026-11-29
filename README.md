@@ -98,7 +98,7 @@ See the [evaluation protocol](skills/usability-audit/references/evaluation-proto
 
 ## Version and validation
 
-Published package: **4.0.1**, based on the existing 4.0 methodology. See [CHANGELOG.md](CHANGELOG.md). This publication adds repository documentation, examples and packaging fixes; it does not claim newly validated audit accuracy.
+Published package: **4.1.0**, extending the existing 4.0 methodology. See [CHANGELOG.md](CHANGELOG.md). This update adds balanced coverage and evidence gates, explicit scenario-execution records, reusable action/retest templates and an update-time GitHub mirror workflow. Structural validation and a small synthetic protocol exercise do not establish real-user validity or audit accuracy.
 
 The source skill passed the bundled skill frontmatter validator. Repository checks cover relative file links and packaging integrity. No cross-client runtime evaluation or real-user study is claimed.
 
@@ -107,3 +107,13 @@ The source skill passed the bundled skill frontmatter validator. Repository chec
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes. Keep evidence boundaries and stable criterion IDs intact. Use synthetic or explicitly authorized examples; never submit private product screens, research or personal data without permission.
 
 No license has been selected. Public visibility alone does not grant an open-source license. Contact the author for permission to reuse or redistribute beyond rights otherwise provided by law or GitHub's terms.
+
+## Report quality in 4.1
+
+Reports must connect a task and exact evidence to the consequence, specific correction and acceptance check. Easily extracted DOM findings must not substitute for visual or contextual coverage. If important visuals or task transitions are unavailable, the result is labelled preliminary or scoped. Annotated original evidence is preferred when available and permitted; text-only evidence must be disclosed.
+
+Next steps explicitly distinguish **implement**, **test** and **clarify**. See [report-quality.md](skills/usability-audit/references/report-quality.md) for the reusable finding, scenario and revision contracts.
+
+## Maintainer synchronization
+
+After an authorized skill update, the maintaining agent saves the personal skill and mirrors its distributable files, version and relevant bilingual documentation here, then reads the changes back. See [publishing.md](skills/usability-audit/references/publishing.md). This is an update-time completion workflow, not a background watcher for arbitrary edits. Client artifacts, audit reports and private evidence are excluded. Blocked updates must be reported as pending rather than successful.
