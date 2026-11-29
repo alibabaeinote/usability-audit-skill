@@ -77,6 +77,14 @@ Before every review, read [evaluation-protocol.md](references/evaluation-protoco
 6. Merge duplicate root causes across lenses and dimensions; preserve C05/C13 and C10/C15 distinctions without double counting. Prioritize evidenced harm and task blockers, separately recording severity, confidence, observed reach and business relevance. Separate hypotheses and non-defect opportunities.
 7. Render detailed and simple guided versions from the same stable-ID register using the report contract. On revisions retest acceptance criteria, preserve IDs and inspect adjacent behavior for regressions.
 
+## Report quality and reuse gate
+
+Before final delivery, read and apply [report-quality.md](references/report-quality.md). Make visual evidence navigable when available and permitted; balance visual, interaction, content and contextual inspection rather than letting easily extracted DOM issues define the review. Record scenarios actually executed and the last verified step. Calibrate the headline to the weakest material evidence: label a limited inspection preliminary rather than implying a complete audit. Route every next step to `اصلاح کن / آزمایش کن / اطلاعات بگیر`, with an acceptance check or resolving evidence. Preserve stable finding/evidence IDs and versioned retest records.
+
+## Maintainer updates and GitHub mirror
+
+Only when this skill is explicitly updated, follow [publishing.md](references/publishing.md) to save the personal skill and mirror the distributable package and documentation to `alibabaeinote/usability-audit-skill`. The owner authorized this mirror on 2026-11-29; routine updates need no repeated approval. Do not publish reviewed products, report evidence, private source links, credentials or unrelated personal-skill files. Ordinary UI reviews do not update the skill. This is an update-time completion rule, not a background watcher; report a blocked mirror honestly.
+
 ## Evidence discipline
 
 - Label findings `مشاهده‌شده` for directly visible/reproduced evidence or `نیازمند اعتبارسنجی` for a plausible interpretation. Use confidence `زیاد / متوسط / کم`, separately from severity. Describe user impact as likely unless actually observed in research.
@@ -120,7 +128,7 @@ These are targeted web checks, not a complete WCAG audit. Apply only to the rele
 - Labels must identify inputs; placeholders are not a substitute. Semantic and keyboard claims require implementation evidence.
 
 Primary references checked 2026-11-26:
-- Ali Babaei's original 18-item source checklist; this skill adds operational interpretation, prioritization and reporting. The unpublished source document is not required to run the bundled checklist.
+- Ali Babaei's original 18-item checklist; the bundled C01–C18 criteria contain the operational interpretation. The unpublished source document is not required to use this skill.
 - https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html
 - https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html
 - https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html
@@ -171,7 +179,7 @@ For an explicitly requested process review with decision history, review the rat
 
 ## Revision
 
-4.0.1 — 2026-11-29: Public distribution packaging; retain the 4.0 method, omit the unpublished source-document URL and align the protocol summary with the two-version output default.
+4.1.0 — 2026-11-29: Add balanced coverage and visual-evidence gates, executed-scenario records, preliminary-report calibration, implement/test/clarify action routing, reusable finding and retest templates, and an owner-authorized GitHub mirror completion rule.
 
 4.0 — 2026-11-29: Add the eight-question operating contract, artifact readiness gates, E/Q/I dimensions, explicit ordered analysis and scenario diagnostics; produce linked detailed and simple guided outputs, preferring editable Google Docs plus visual PDF with contextual FigJam use.
 
