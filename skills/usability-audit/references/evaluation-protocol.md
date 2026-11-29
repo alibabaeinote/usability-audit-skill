@@ -20,7 +20,7 @@ Use these as the operating contract, not eight compulsory headings in a short re
 | In which impact domain? | User/human, aesthetic, technical/operational, product/business and brand; attach only relevant effects, with evidence status. |
 | What algorithm? | Follow the ordered gates below; do not fabricate outputs when inputs are insufficient. |
 | What analysis method? | Use the appropriate combination of heuristic inspection, pattern comparison, scenario walkthrough, consistency review, measurement and hypothesis/tradeoff analysis. |
-| What useful output? | Maintain one evidence/finding register; produce both detailed and simple guided reports by default, unless the user requests chat-only or a single version. |
+| What useful output? | Maintain one evidence/finding register; produce detailed and simple guided versions by default, unless the user requests chat-only or a single version. |
 
 ## Ordered algorithm and readiness gates
 
@@ -145,6 +145,10 @@ Scale detail to actual material; include these views when applicable:
 8. Prioritized improvement plan, clearly separated opportunities and open questions, acceptance/validation plan and design decisions to preserve.
 
 Make the audit trail navigable using IDs and evidence references; avoid repeating the same prose in every view. Supply machine-readable exports only when requested; use the same register and scopes.
+
+## Report quality gate
+
+Apply [report-quality.md](report-quality.md) before rendering both reports. Its evidence, scenario, action-routing and revision rules supplement this protocol. Include inspected viewport, artifact state/version, executed versus inferred scenario steps and important evidence gaps. If core visuals or task transitions are unavailable, call the result a preliminary or scoped inspection in the title and conclusion. Do not turn incomplete visual coverage into an overall UI-quality judgment.
 
 ## Validation and re-review
 
