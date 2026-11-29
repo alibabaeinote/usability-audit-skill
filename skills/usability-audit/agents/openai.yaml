@@ -1,0 +1,16 @@
+interface:
+  display_name: usability audit
+  short_description: Review UI decisions with evidence and guided improvements
+  default_prompt: Use $usability-audit to assess this artifact’s readiness, review
+    General and Specific usability with evidence and explicit assumptions, and produce
+    a detailed traceable report plus a simple guided improvement version with shared
+    finding IDs and acceptance checks.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
