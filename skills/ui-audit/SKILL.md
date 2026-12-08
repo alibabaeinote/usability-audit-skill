@@ -7,7 +7,7 @@ description: "Review UI screens and flows with an ordered, evidence-aware protoc
 
 Copyright © 2026 Ali Babaei. Licensed under the [UI Audit — Free Use License v1.0](LICENSE.md). Retain the copyright notice and license in permitted copies; public redistribution and commercial distribution of the skill itself require prior written permission, subject to applicable law and GitHub's terms.
 
-Review whether people can understand and complete the intended task. Produce two linked Persian report versions from one evidence register: a detailed audit and a simple, guided improvement report. Scale both to actual scope. This is an expert inspection, not a user test or accessibility certification. Preserve the installed skill name `ui-audit`.
+Review whether people can understand and complete the intended task. Produce two linked report versions from one evidence register: a detailed audit and a simple, guided improvement report. Scale both to actual scope. This is an expert inspection, not a user test or accessibility certification. Preserve the installed skill name `ui-audit`.
 
 ## Scope and inputs
 
@@ -159,7 +159,9 @@ Distinguish `موضعی` (one location), `تکرارشونده` (multiple docume
 
 For a full requested report, provide three linked views from the same register: task/step map, severity/category summary of unique findings, and recurrence table with occurrence references. Keep the simple report to priority findings plus one recurrence line; add an occurrence/scope column only when useful. Never add category counts to severity counts: they describe the same findings from different angles. Re-review keeps parent and occurrence IDs stable, records resolved and remaining occurrences separately, and checks a corrected shared component in each affected context.
 
-## Two-version Persian report — output contract
+## Two-version report — output contract
+
+**Report language:** Both the detailed audit and guided improvement report default to professional English (LTR), regardless of the prompt or reviewed interface language. If the requester explicitly asks for Persian output, deliver both in accurate, natural professional Persian with native RTL layout, Persian punctuation, correct mixed-script handling, and consistent UX terminology. Translate all headings, labels, finding explanations, action and retest statuses; preserve stable IDs, exact original UI quotations, proper names and necessary technical terms. Do not mix report languages unintentionally. The language and direction of the reviewed artifact remain independent of report language. Preserve the same analytical rigor, evidence boundaries and report depth in either language. An explicit language request for only one report applies to that report.
 
 Use [evaluation-protocol.md](references/evaluation-protocol.md) for detailed structure and format selection. Produce both versions for an ordinary artifact review unless the user narrows the output; maintain the same evidence, stable U IDs and General/Specific conclusions in both. Do not produce a lengthy report about an artifact that cannot be accessed. Respect a chat-only request; file-creation and connector availability must be real, not assumed.
 
@@ -167,7 +169,7 @@ Use [evaluation-protocol.md](references/evaluation-protocol.md) for detailed str
 - **Simple guided improvement:** prefer a short visual PDF, designed as a practical guide rather than a reduced finding dump. Show the task obstacle, exact location, why it matters, concrete correction or labelled illustrative example, execution order and acceptance check. Include annotated artifact crops when available and useful; preserve finding IDs. A screenshot sketch is a recommendation, not the original or a verified solution. Keep General/Specific conclusions and major limitations visible.
 - **FigJam:** use when requested or when collaborative flow mapping/working sessions are the stated goal. Arrange scenario/flow, evidence, findings, proposed changes and actions spatially with linked IDs. It is an optional review workspace rather than a compulsory third report; do not post comments or invite others without authorization.
 
-Scale the guided PDF to the material: a few high-value findings and an actionable plan, without an arbitrary page quota or omitting serious issues. Use Persian RTL typography and readable type weights; use Kalameh when available and disclose meaningful font substitutions. Use restrained color, strong hierarchy and legible annotations. Use relevant document/PDF/FigJam skills when creating those artifacts and follow saving instructions. Supply the actual links and a concise insight summary in chat. Do not create branded visuals, source redesigns or before/after product changes beyond the requested review scope; clearly labelled explanatory examples are allowed in the guide.
+Scale the guided PDF to the material: a few high-value findings and an actionable plan, without an arbitrary page quota or omitting serious issues. Use readable typography and the selected report direction: English LTR by default; Persian RTL when explicitly requested, using Kalameh when available and disclosing meaningful font substitutions. Use restrained color, strong hierarchy and legible annotations. Use relevant document/PDF/FigJam skills when creating those artifacts and follow saving instructions. Supply the actual links and a concise insight summary in chat. Do not create branded visuals, source redesigns or before/after product changes beyond the requested review scope; clearly labelled explanatory examples are allowed in the guide.
 
 If the user requests only a quick chat review, use the simple protocol: usually 3–5 supported findings/insights with evidence, severity/confidence, consequence, correction and acceptance check, plus up to three ordered actions and a short coverage/recurrence line. Use finding blocks instead of wide mobile tables. No need to show the internal matrix in simple mode.
 
@@ -180,6 +182,8 @@ Only when requested or when supplied project/handoff context makes it relevant, 
 For an explicitly requested process review with decision history, review the rationale and tradeoffs among task/user needs, ergonomics, ethics/privacy, accessibility, platform, engineering constraints, time/budget, product/brand/business goals, maintainability and designer judgment. Label interpretations and missing evidence. Do not infer the team's process from appearance, impose a universal ranking, or put accessibility/ethics last because of cost. Preserve this optional mode without running it during an ordinary screenshot review.
 
 ## Revision
+
+5.1.0 — 2026-12-08: Default both reports to English; explicitly requested Persian reports use precise professional Persian and native RTL without changing the audit methodology.
 
 5.0.0 — 2026-12-08: Rename to UI Audit (`ui-audit`); no evaluation methodology changes. Replace the old installed folder and invocation when upgrading.
 
