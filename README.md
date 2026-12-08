@@ -6,7 +6,7 @@
 
 Created by [Ali Babaei](https://github.com/alibabaeinote), Product/UX Designer and UX Design Coach.
 
-UI Audit is an AI agent skill for reviewing screenshots, Figma frames, prototypes, HTML and live interfaces. It connects observable design choices to user tasks, relevant criteria, likely consequences, concrete corrections and acceptance checks. Its default reports are in Persian, with explicit RTL considerations.
+UI Audit is an AI agent skill for reviewing screenshots, Figma frames, prototypes, HTML and live interfaces. It connects observable design choices to user tasks, relevant criteria, likely consequences, concrete corrections and acceptance checks. Both reports default to professional English (LTR). Explicitly request Persian for precise professional Persian reports with native RTL layout; the reviewed interface language does not determine report language.
 
 This is a structured **expert inspection**. It does not replace research with target users, establish measured conversion impact, or certify accessibility compliance.
 
@@ -100,7 +100,7 @@ See the [evaluation protocol](skills/ui-audit/references/evaluation-protocol.md)
 
 ## Version and validation
 
-Published package: **5.0.0**, a naming and installation-path migration of 4.1.0 with unchanged evaluation methodology. See [CHANGELOG.md](CHANGELOG.md). This update adds balanced coverage and evidence gates, explicit scenario-execution records, reusable action/retest templates and an update-time GitHub mirror workflow. Structural validation and a small synthetic protocol exercise do not establish real-user validity or audit accuracy.
+Published package: **5.1.0**, with English-default reports and explicitly requested Persian RTL output; the evaluation methodology remains unchanged. See [CHANGELOG.md](CHANGELOG.md). This update adds balanced coverage and evidence gates, explicit scenario-execution records, reusable action/retest templates and an update-time GitHub mirror workflow. Structural validation and a small synthetic protocol exercise do not establish real-user validity or audit accuracy.
 
 The source skill passed the bundled skill frontmatter validator. Repository checks cover relative file links and packaging integrity. No cross-client runtime evaluation or real-user study is claimed.
 
