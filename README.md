@@ -106,7 +106,7 @@ The source skill passed the bundled skill frontmatter validator. Repository chec
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes. Keep evidence boundaries and stable criterion IDs intact. Use synthetic or explicitly authorized examples; never submit private product screens, research or personal data without permission.
 
-No license has been selected. Public visibility alone does not grant an open-source license. Contact the author for permission to reuse or redistribute beyond rights otherwise provided by law or GitHub's terms.
+**Copyright © 2026 Ali Babaei.** Licensed under the [Usability Audit — Free Use License v1.0](LICENSE.md). Personal, educational, professional and internal organizational use and adaptation are free, including paid client work. Public redistribution, republication and commercial distribution of the skill itself require prior written permission, subject to applicable law and GitHub's terms. Generated reports may be used commercially subject to third-party rights. This is source-available, not open source.
 
 ## Report quality in 4.1
 
