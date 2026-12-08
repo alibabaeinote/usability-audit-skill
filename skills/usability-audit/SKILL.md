@@ -5,6 +5,8 @@ description: "Review UI screens and flows with an ordered, evidence-aware protoc
 
 # UI Usability Review
 
+Copyright © 2026 Ali Babaei. Licensed under the [Usability Audit — Free Use License v1.0](LICENSE.md). Retain the copyright notice and license in permitted copies; public redistribution and commercial distribution of the skill itself require prior written permission, subject to applicable law and GitHub's terms.
+
 Review whether people can understand and complete the intended task. Produce two linked Persian report versions from one evidence register: a detailed audit and a simple, guided improvement report. Scale both to actual scope. This is an expert inspection, not a user test or accessibility certification. Preserve the installed skill name `usability-audit`.
 
 ## Scope and inputs
