@@ -58,3 +58,7 @@ Both report depths use the same stable register. The simple guide should enable 
 Before delivery verify: every conclusion has adequate evidence; every U ID points to an actual state; recommendations are specific; severity is justified; safe task coverage is explicit; action routes and acceptance checks are usable; repeated causes are deduplicated; document typography and annotations are readable. Structural checks do not establish audit accuracy.
 
 On revision retain U/EV and occurrence IDs, record artifact version and change history, and distinguish resolved, partial, remaining and unassessed. A changed screenshot alone does not prove behavior is fixed. Inspect adjacent states for regressions. Do not compute improvement percentages across changed scopes. Keep the review evidence in the authorized report destination, never in the skill's public repository by default.
+
+## Report language quality gate
+
+Both reports default to professional English (LTR). When Persian output is explicitly requested, use precise natural Persian, native RTL, consistent UX terminology, localized headings, statuses and action labels, and correct bidirectional text. Preserve exact evidence quotations and stable IDs. Apply identical evidence and acceptance standards in either language.
