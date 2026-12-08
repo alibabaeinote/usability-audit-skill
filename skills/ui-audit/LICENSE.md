@@ -1,10 +1,10 @@
-# Usability Audit — Free Use License v1.0
+# UI Audit — Free Use License v1.0
 
 Copyright © 2026 Ali Babaei. All rights reserved, except as expressly permitted by this license.
 
 ## Permission
 
-You may download, copy, install, run, and adapt the Usability Audit skill and its accompanying documentation for your own personal, educational, professional, or internal organizational use, free of charge, including use in paid client projects and commercial business operations. You may share copies internally within your organization or team for those purposes, provided this license and the copyright notice are retained.
+You may download, copy, install, run, and adapt the UI Audit skill and its accompanying documentation for your own personal, educational, professional, or internal organizational use, free of charge, including use in paid client projects and commercial business operations. You may share copies internally within your organization or team for those purposes, provided this license and the copyright notice are retained.
 
 You may use, share, and commercially exploit reports and other outputs generated using the skill, subject to applicable law and third-party rights. This permission does not authorize redistribution of the skill itself embedded in such outputs.
 

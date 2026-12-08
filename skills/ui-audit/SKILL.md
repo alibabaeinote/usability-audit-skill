@@ -1,13 +1,13 @@
 ---
-name: usability-audit
+name: ui-audit
 description: "Review UI screens and flows with an ordered, evidence-aware protocol: assess artifact readiness, reconstruct observable design decisions and conditional user/task/business context, apply General and Specific criteria, and produce two linked outputs: a detailed traceable audit and a simple guided improvement report. Cover all UI families with severity, confidence, recurrence and acceptance/retest tracking. Use for usability reviews of screenshots, Figma, prototypes, HTML or live interfaces."
 ---
 
-# UI Usability Review
+# UI Audit
 
-Copyright © 2026 Ali Babaei. Licensed under the [Usability Audit — Free Use License v1.0](LICENSE.md). Retain the copyright notice and license in permitted copies; public redistribution and commercial distribution of the skill itself require prior written permission, subject to applicable law and GitHub's terms.
+Copyright © 2026 Ali Babaei. Licensed under the [UI Audit — Free Use License v1.0](LICENSE.md). Retain the copyright notice and license in permitted copies; public redistribution and commercial distribution of the skill itself require prior written permission, subject to applicable law and GitHub's terms.
 
-Review whether people can understand and complete the intended task. Produce two linked Persian report versions from one evidence register: a detailed audit and a simple, guided improvement report. Scale both to actual scope. This is an expert inspection, not a user test or accessibility certification. Preserve the installed skill name `usability-audit`.
+Review whether people can understand and complete the intended task. Produce two linked Persian report versions from one evidence register: a detailed audit and a simple, guided improvement report. Scale both to actual scope. This is an expert inspection, not a user test or accessibility certification. Preserve the installed skill name `ui-audit`.
 
 ## Scope and inputs
 
@@ -180,6 +180,8 @@ Only when requested or when supplied project/handoff context makes it relevant, 
 For an explicitly requested process review with decision history, review the rationale and tradeoffs among task/user needs, ergonomics, ethics/privacy, accessibility, platform, engineering constraints, time/budget, product/brand/business goals, maintainability and designer judgment. Label interpretations and missing evidence. Do not infer the team's process from appearance, impose a universal ranking, or put accessibility/ethics last because of cost. Preserve this optional mode without running it during an ordinary screenshot review.
 
 ## Revision
+
+5.0.0 — 2026-12-08: Rename to UI Audit (`ui-audit`); no evaluation methodology changes. Replace the old installed folder and invocation when upgrading.
 
 4.1.0 — 2026-11-29: Add balanced coverage and visual-evidence gates, executed-scenario records, preliminary-report calibration, implement/test/clarify action routing, reusable finding and retest templates, and an owner-authorized GitHub mirror completion rule.
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.0.0 — 2026-12-08
+
+- Rename the skill to UI Audit and the invocation identifier to `ui-audit` (formerly `usability-audit`); migrate the installable folder and metadata. No changes to the evaluation methodology or criteria.
+- Existing installations should replace the old folder with `skills/ui-audit` and use `$ui-audit`. The repository URL remains unchanged.
+- Rename the license heading without changing granted rights or copyright.
+
 ## 4.1.0 — 2026-11-29
 
 - Add balanced visual, interaction, content and context coverage gates without defect quotas.

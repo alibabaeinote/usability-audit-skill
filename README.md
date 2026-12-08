@@ -1,12 +1,12 @@
-# Usability Audit
+# UI Audit
 
 **Evidence-aware UI reviews, from design decisions to actionable improvements.**
 
-[راهنمای فارسی](README.fa.md) · [Skill instructions](skills/usability-audit/SKILL.md) · [Example report](examples/sample-review.md) · [Contributing](CONTRIBUTING.md)
+[راهنمای فارسی](README.fa.md) · [Skill instructions](skills/ui-audit/SKILL.md) · [Example report](examples/sample-review.md) · [Contributing](CONTRIBUTING.md)
 
 Created by [Ali Babaei](https://github.com/alibabaeinote), Product/UX Designer and UX Design Coach.
 
-Usability Audit is an AI agent skill for reviewing screenshots, Figma frames, prototypes, HTML and live interfaces. It connects observable design choices to user tasks, relevant criteria, likely consequences, concrete corrections and acceptance checks. Its default reports are in Persian, with explicit RTL considerations.
+UI Audit is an AI agent skill for reviewing screenshots, Figma frames, prototypes, HTML and live interfaces. It connects observable design choices to user tasks, relevant criteria, likely consequences, concrete corrections and acceptance checks. Its default reports are in Persian, with explicit RTL considerations.
 
 This is a structured **expert inspection**. It does not replace research with target users, establish measured conversion impact, or certify accessibility compliance.
 
@@ -27,14 +27,14 @@ The framework preserves 18 core criteria (C01–C18), seven context lenses (P01�
 
 ## Quick start
 
-1. Install the `skills/usability-audit` directory in a supported agent's skill directory.
+1. Install the `skills/ui-audit` directory in a supported agent's skill directory.
 2. Supply the actual artifact and, when known, its primary task, intended users and platform.
-3. Invoke `usability-audit`. Ask for a quick chat review or both full reports.
+3. Invoke `ui-audit`. Ask for a quick chat review or both full reports.
 
 Example prompt:
 
 ```text
-Use $usability-audit to review these appointment-booking screens.
+Use $ui-audit to review these appointment-booking screens.
 Primary task: find a suitable doctor and reserve an available appointment.
 Platform: mobile web, Persian RTL.
 Produce a detailed audit and a simple guided improvement report.
@@ -44,22 +44,24 @@ Separate observed evidence from assumptions; include acceptance checks.
 For a short review:
 
 ```text
-Use $usability-audit on this screenshot. Chat only.
+Use $ui-audit on this screenshot. Chat only.
 Give the strongest supported findings, their severity and confidence,
 specific fixes, and a short coverage statement.
 ```
 
 ## Installation
 
+Migration from 4.1.0: replace the old `usability-audit` installed folder with `ui-audit` and invoke `$ui-audit`. The GitHub repository URL remains unchanged.
+
 For Codex, clone this repository and copy the complete skill folder into your personal skills directory:
 
 ```bash
 git clone https://github.com/alibabaeinote/usability-audit-skill.git
 mkdir -p ~/.codex/skills
-cp -R usability-audit-skill/skills/usability-audit ~/.codex/skills/
+cp -R usability-audit-skill/skills/ui-audit ~/.codex/skills/
 ```
 
-If a folder with that name already exists, compare or back it up before replacing it. The installable skill is the inner `usability-audit` directory, not the repository root. Reload the client if the skill list does not refresh.
+If a folder with that name already exists, compare or back it up before replacing it. The installable skill is the inner `ui-audit` directory, not the repository root. Reload the client if the skill list does not refresh.
 
 Other agents may accept `SKILL.md` and its relative resources, but their installation paths, invocation syntax and tool support differ. Compatibility across clients has not been runtime-tested. GitHub publication does not automatically install the skill in ChatGPT.
 
@@ -94,11 +96,11 @@ The default full review produces a detailed editable audit (preferably Google Do
 
 Each finding links evidence → criterion → task mechanism → consequence → correction → acceptance check. Severity uses S1–S4; confidence remains a separate field. Missing screenshots do not prove that a state was never designed. Static images cannot establish keyboard order, screen-reader behavior, timing, true hit areas or user success rates.
 
-See the [evaluation protocol](skills/usability-audit/references/evaluation-protocol.md) for the complete contract and [synthetic sample](examples/sample-review.md) for report shape.
+See the [evaluation protocol](skills/ui-audit/references/evaluation-protocol.md) for the complete contract and [synthetic sample](examples/sample-review.md) for report shape.
 
 ## Version and validation
 
-Published package: **4.1.0**, extending the existing 4.0 methodology. See [CHANGELOG.md](CHANGELOG.md). This update adds balanced coverage and evidence gates, explicit scenario-execution records, reusable action/retest templates and an update-time GitHub mirror workflow. Structural validation and a small synthetic protocol exercise do not establish real-user validity or audit accuracy.
+Published package: **5.0.0**, a naming and installation-path migration of 4.1.0 with unchanged evaluation methodology. See [CHANGELOG.md](CHANGELOG.md). This update adds balanced coverage and evidence gates, explicit scenario-execution records, reusable action/retest templates and an update-time GitHub mirror workflow. Structural validation and a small synthetic protocol exercise do not establish real-user validity or audit accuracy.
 
 The source skill passed the bundled skill frontmatter validator. Repository checks cover relative file links and packaging integrity. No cross-client runtime evaluation or real-user study is claimed.
 
@@ -106,14 +108,14 @@ The source skill passed the bundled skill frontmatter validator. Repository chec
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes. Keep evidence boundaries and stable criterion IDs intact. Use synthetic or explicitly authorized examples; never submit private product screens, research or personal data without permission.
 
-**Copyright © 2026 Ali Babaei.** Licensed under the [Usability Audit — Free Use License v1.0](LICENSE.md). Personal, educational, professional and internal organizational use and adaptation are free, including paid client work. Public redistribution, republication and commercial distribution of the skill itself require prior written permission, subject to applicable law and GitHub's terms. Generated reports may be used commercially subject to third-party rights. This is source-available, not open source.
+**Copyright © 2026 Ali Babaei.** Licensed under the [UI Audit — Free Use License v1.0](LICENSE.md). Personal, educational, professional and internal organizational use and adaptation are free, including paid client work. Public redistribution, republication and commercial distribution of the skill itself require prior written permission, subject to applicable law and GitHub's terms. Generated reports may be used commercially subject to third-party rights. This is source-available, not open source.
 
 ## Report quality in 4.1
 
 Reports must connect a task and exact evidence to the consequence, specific correction and acceptance check. Easily extracted DOM findings must not substitute for visual or contextual coverage. If important visuals or task transitions are unavailable, the result is labelled preliminary or scoped. Annotated original evidence is preferred when available and permitted; text-only evidence must be disclosed.
 
-Next steps explicitly distinguish **implement**, **test** and **clarify**. See [report-quality.md](skills/usability-audit/references/report-quality.md) for the reusable finding, scenario and revision contracts.
+Next steps explicitly distinguish **implement**, **test** and **clarify**. See [report-quality.md](skills/ui-audit/references/report-quality.md) for the reusable finding, scenario and revision contracts.
 
 ## Maintainer synchronization
 
-After an authorized skill update, the maintaining agent saves the personal skill and mirrors its distributable files, version and relevant bilingual documentation here, then reads the changes back. See [publishing.md](skills/usability-audit/references/publishing.md). This is an update-time completion workflow, not a background watcher for arbitrary edits. Client artifacts, audit reports and private evidence are excluded. Blocked updates must be reported as pending rather than successful.
+After an authorized skill update, the maintaining agent saves the personal skill and mirrors its distributable files, version and relevant bilingual documentation here, then reads the changes back. See [publishing.md](skills/ui-audit/references/publishing.md). This is an update-time completion workflow, not a background watcher for arbitrary edits. Client artifacts, audit reports and private evidence are excluded. Blocked updates must be reported as pending rather than successful.

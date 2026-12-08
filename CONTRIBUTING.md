@@ -9,7 +9,7 @@ Propose a focused issue or pull request with the problem, evidence, intended beh
 - Separate evidence, interpretation, severity, confidence and observed scope.
 - Do not introduce universal UI prescriptions, fabricated scores or certification claims.
 - Keep both report depths linked to one finding register.
-- Add agent-essential material inside `skills/usability-audit`; keep human-facing documentation at repository level.
+- Add agent-essential material inside `skills/ui-audit`; keep human-facing documentation at repository level.
 - Preserve relative links and include every referenced bundled resource.
 
 ## Verification
@@ -20,4 +20,4 @@ Update CHANGELOG.md for meaningful changes. Use a major version for incompatible
 
 Remove personal data, credentials, private URLs and unapproved product/research artifacts from submissions. Do not paste sensitive evidence into public issues.
 
-No license is currently selected. Discuss reuse permissions with the author before redistributing this work.
+See the [UI Audit Free Use License](LICENSE.md) for reuse permissions.

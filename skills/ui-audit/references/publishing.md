@@ -5,7 +5,7 @@ Apply only after an explicitly authorized change to this personal skill, never d
 ## Fixed destination and boundaries
 
 - Repository: `alibabaeinote/usability-audit-skill`; verify the authenticated account and current repository before writes.
-- Distributable folder: `skills/usability-audit/` containing SKILL.md, referenced resources, assets and agents metadata.
+- Distributable folder: `skills/ui-audit/` containing SKILL.md, referenced resources, assets and agents metadata.
 - Human docs at repository root: README.md, README.fa.md, CHANGELOG.md and CONTRIBUTING.md.
 - Mirror only this skill and relevant documentation. Do not copy the personal-skills repository, private source-document URLs, session metadata, credentials, client research, audit reports or screenshots.
 - Retain the repository's existing visibility and license unless separately authorized to change them. Do not call a private repository public or an unlicensed repository open source.
@@ -13,7 +13,7 @@ Apply only after an explicitly authorized change to this personal skill, never d
 ## Required update transaction
 
 1. Read current personal skill and current GitHub versions of files to change. Preserve unrelated upstream edits, files and license choices. Resolve drift explicitly; do not overwrite newer content from a stale local export.
-2. Update the skill in its canonical personal-skills checkout using the skill-creator workflow. Keep the `usability-audit` name and stable criterion IDs. Bump semantic version in Revision and CHANGELOG together; use major for incompatible changes, minor for compatible capability additions and patch for editorial fixes.
+2. Update the skill in its canonical personal-skills checkout using the skill-creator workflow. Keep the `ui-audit` name and stable criterion IDs. Bump semantic version in Revision and CHANGELOG together; use major for incompatible changes, minor for compatible capability additions and patch for editorial fixes.
 3. Validate frontmatter, metadata paths, local Markdown links, protocol consistency and release version. If behavior changes, perform a relevant scoped evaluation and state its real limits. Do not claim real-user or cross-client validation from structural checks.
 4. Save and verify the personal-skill update through its normal persistence workflow.
 5. Export the complete distributable folder to the fixed GitHub path. Include newly referenced files. Update both READMEs when capabilities/install/output behavior changes and add an accurate changelog entry. Keep maintainer workflow references present so the exported package has no broken links.
