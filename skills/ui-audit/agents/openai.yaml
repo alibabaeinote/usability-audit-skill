@@ -4,7 +4,7 @@ interface:
   default_prompt: Use $ui-audit to assess this artifact’s readiness, review
     General and Specific usability with evidence and explicit assumptions, and produce
     a detailed traceable report plus a simple guided improvement version with shared
-    finding IDs and acceptance checks.
+    finding IDs and acceptance checks. Default both reports to English; use professional Persian RTL when explicitly requested.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
