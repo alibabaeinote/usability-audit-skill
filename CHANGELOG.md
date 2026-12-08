@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.1.0 — 2026-12-08
+
+- Default both reports to professional English (LTR), independent of prompt and artifact language.
+- Honor explicit Persian output requests with precise professional Persian, native RTL and localized labels; preserve evidence and stable IDs.
+- Keep evaluation methodology and report depth unchanged.
+
 ## 5.0.0 — 2026-12-08
 
 - Rename the skill to UI Audit and the invocation identifier to `ui-audit` (formerly `usability-audit`); migrate the installable folder and metadata. No changes to the evaluation methodology or criteria.
